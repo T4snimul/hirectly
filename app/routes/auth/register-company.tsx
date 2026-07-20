@@ -9,7 +9,7 @@ import Feature from "./components/feature";
 import TypeToggle from "./components/type-toggle";
 
 export function meta() {
-  return [{ title: "Register Your Company - LWS Job Portal" }];
+  return [{ title: "Register Your Company - Hirectly" }];
 }
 
 export default function RegisterCompany() {

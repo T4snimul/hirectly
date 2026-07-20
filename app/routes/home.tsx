@@ -3,11 +3,12 @@ import { useAuth } from "~/contexts/auth-context";
 import CompanyDashboard from "./company/company-dashboard";
 import UserDashboard from "./user/user-dashboard";
 import Hero from "./home/hero";
+import Search from "./home/search";
 
 export function meta({}: Route.MetaArgs) {
   return [
-    { title: "New React Router App" },
-    { name: "description", content: "Welcome to React Router!" },
+    { title: "Hirectly" },
+    { name: "description", content: "Welcome to Hirectly!" },
   ];
 }
 
@@ -21,7 +22,10 @@ export default function Home() {
       ) : user?.role === "USER" ? (
         <UserDashboard />
       ) : (
-        <Hero />
+        <>
+          <Hero />
+          <Search />
+        </>
       )}
     </>
   );

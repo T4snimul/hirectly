@@ -4,7 +4,7 @@ export default function Footer() {
       <div className="container mx-auto px-4 py-12">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div>
-            <h3 className="font-semibold mb-4">LWS Job Portal</h3>
+            <h3 className="font-semibold mb-4">Hirectly</h3>
             <p className="text-sm text-muted-foreground">
               Your trusted platform for finding the perfect job or the perfect
               candidate.
@@ -87,7 +87,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="border-t border-border mt-8 pt-8 text-center text-sm text-muted-foreground">
-          <p>&copy; 2025 LWS Job Portal. All rights reserved.</p>
+          <p>&copy; 2025 Hirectly. All rights reserved.</p>
         </div>
       </div>
     </footer>

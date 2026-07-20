@@ -63,7 +63,7 @@ export default function Header({
         <div className="flex items-center gap-8">
           <NavLink to="/" className="flex items-center space-x-2">
             <Briefcase className="h-8 w-8 text-[hsl(var(--color-primary))]"></Briefcase>
-            <span className="text-xl font-bold">LWS Job Portal</span>
+            <span className="text-xl font-bold">Hirectly</span>
           </NavLink>
           {navLinks && (
             <nav className="hidden md:flex items-center gap-6">

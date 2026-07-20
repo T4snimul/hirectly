@@ -29,10 +29,6 @@ const loginTypes = [
 export default function Login() {
   return (
     <>
-      <Header
-        spanText="Do not have an account?"
-        primaryLink={{ label: "Sign Up", path: "/register" }}
-      />
       <Container>
         <Centered>
           <PageTitle
