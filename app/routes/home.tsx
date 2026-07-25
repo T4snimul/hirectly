@@ -4,6 +4,8 @@ import CompanyDashboard from "./company/company-dashboard";
 import UserDashboard from "./user/user-dashboard";
 import Hero from "./home/hero";
 import Search from "./home/search";
+import AvailableJobs from "./home/available-jobs";
+import api from "~/api/axios";
 
 export function meta({}: Route.MetaArgs) {
   return [
@@ -12,8 +14,18 @@ export function meta({}: Route.MetaArgs) {
   ];
 }
 
-export default function Home() {
+export async function clientLoader({ params }: Route.ClientLoaderArgs) {
+  const jobs = await api.get(`/jobs`);
+  return jobs;
+}
+
+export function HydrateFallback() {
+  return <div>Loading...</div>;
+}
+
+export default function Home({ loaderData }: Route.ComponentProps) {
   const { user } = useAuth();
+  const { data } = loaderData;
 
   return (
     <>
@@ -25,6 +37,7 @@ export default function Home() {
         <>
           <Hero />
           <Search />
+          <AvailableJobs jobs={data.data} />
         </>
       )}
     </>

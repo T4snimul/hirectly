@@ -1,6 +1,6 @@
 export default function Footer() {
   return (
-    <footer className="border-t border-border bg-muted/30 mt-16">
+    <footer className="border-t border-border border-[hsl(var(--color-border))] bg-muted/30 mt-16">
       <div className="container mx-auto px-4 py-12">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div>
@@ -86,7 +86,7 @@ export default function Footer() {
             </ul>
           </div>
         </div>
-        <div className="border-t border-border mt-8 pt-8 text-center text-sm text-muted-foreground">
+        <div className="border-[hsl(var(--color-border))] border-t border-border mt-8 pt-8 text-center text-sm text-muted-foreground">
           <p>&copy; 2025 Hirectly. All rights reserved.</p>
         </div>
       </div>

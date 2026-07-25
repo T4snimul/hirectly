@@ -10,6 +10,10 @@ Backend API Documentation Link - [Open Documentation](https://documenter.getpost
 
 -[ ] হোম পেজে পেজিনেশন আকারে জব নিয়ে এসে দেখাতে হবে । ইউজার যেকোনো জব সার্চ, ফিল্টার এবং সর্ট করতে পারবে।
 
+- [ ] Define type for jobs
+- [ ] Show Jobs in cards
+- [x] Data fetching
+
 **যা যা করতে হবেঃ**
 
 -[ ] হোম বা Job Details পেজ বা অন্যান্য পেজ থেকে কেউ "Apply Now" বাটনে ক্লিক করলে তাকে কনফার্মেশন মোডাল/ডায়ালগ দেখাতে হবে । এবং ইউজার কে একটা Text Area তে Cover Letter লিখে সাবমিট করতে হবে । ইউজার যেই জব এ এপ্লাই করে ফেলেছেন, সেই জব এ "Apply Now" এর পরিবর্তে "Withdraw Application" বাটন দেখাতে হবে । এবং সেই বাটন এর ফিচার ইমপ্লিমেন্ট করতে হবে ।
