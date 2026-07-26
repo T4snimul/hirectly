@@ -7,22 +7,6 @@ import Search from "./home/search";
 import AvailableJobs from "./home/available-jobs";
 import api from "~/api/axios";
 
-export function meta({}: Route.MetaArgs) {
-  return [
-    { title: "Hirectly" },
-    { name: "description", content: "Welcome to Hirectly!" },
-  ];
-}
-
-export async function clientLoader({ params }: Route.ClientLoaderArgs) {
-  const jobs = await api.get(`/jobs`);
-  return jobs;
-}
-
-export function HydrateFallback() {
-  return <div>Loading...</div>;
-}
-
 export default function Home({ loaderData }: Route.ComponentProps) {
   const { user } = useAuth();
   const { data } = loaderData;
@@ -42,4 +26,20 @@ export default function Home({ loaderData }: Route.ComponentProps) {
       )}
     </>
   );
+}
+
+export function meta({}: Route.MetaArgs) {
+  return [
+    { title: "Hirectly" },
+    { name: "description", content: "Welcome to Hirectly!" },
+  ];
+}
+
+export async function clientLoader() {
+  const jobs = await api.get(`/jobs`);
+  return jobs;
+}
+
+export function HydrateFallback() {
+  return <div>Loading...</div>;
 }
